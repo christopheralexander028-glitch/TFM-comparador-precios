@@ -1,0 +1,41 @@
+supermercado,producto_id,ean,nombre,marca,precio,precio_anterior,precio_por_unidad_ref,unidad_ref,tamano,formato_tamano,fecha_consulta,almacen,formato_original
+Aldi,601186400,,Aceite de oliva suave,OLEARIA DEL OLIVAR,10.35,,3.45,l,3.0,l,2026-12-02T12:49:51.816202+00:00,peninsula,3 l unidad
+Aldi,110500,,Aceite de oliva suave,OLEARIA DEL OLIVAR,3.59,,3.59,l,1.0,l,2026-12-02T12:49:54.009369+00:00,peninsula,1 l unidad
+Aldi,662500,,Aceite de oliva virgen extra,OLEARIA DEL OLIVAR,11.25,,3.75,l,3.0,l,2026-12-02T12:49:56.501492+00:00,peninsula,3 l unidad
+Aldi,571000,,Aceite de oliva virgen extra,OLEARIA DEL OLIVAR,5.24,,6.99,l,750.0,ml,2026-12-02T12:49:58.640583+00:00,peninsula,750 ml unidad
+Aldi,111500,,Aceite de girasol,OLEARIA DE SEMILLAS,1.84,,1.84,l,1.0,l,2026-12-02T12:50:00.919624+00:00,peninsula,1 l unidad
+Aldi,112000,,Aceite refinado de girasol,OLEARIA DE SEMILLAS,8.35,,1.67,l,5.0,l,2026-12-02T12:50:03.474996+00:00,peninsula,5 l unidad
+Aldi,80000,,Leche entera,MILSANI,0.96,,0.96,l,1.0,l,2026-12-02T12:50:05.660284+00:00,peninsula,1 l unidad
+Aldi,80500,,Leche semidesnatada,MILSANI,0.83,,0.83,l,1.0,l,2026-12-02T12:50:07.923027+00:00,peninsula,1 l unidad
+Aldi,81000,,Leche desnatada,MILSANI,0.81,,0.81,l,1.0,l,2026-12-02T12:50:10.063731+00:00,peninsula,1 l unidad
+Aldi,600943001,,Bebida de avena 0%,MYVAY,0.72,,0.72,l,1.0,l,2026-12-02T12:50:12.537375+00:00,peninsula,1 l unidad
+Aldi,380700,,Bebida de soja,MYVAY,0.62,,0.62,l,1.0,l,2026-12-02T12:50:14.713707+00:00,peninsula,1 l unidad
+Aldi,970000,,Bebida de almendras,MYVAY,1.05,,1.05,l,1.0,l,2026-12-02T12:50:17.049794+00:00,peninsula,1 l unidad
+Aldi,246400,,Arroz basmati,LA VILLA,1.89,,1.89,kg,1.0,kg,2026-12-02T12:50:19.483092+00:00,peninsula,1 kg unidad
+Aldi,500000,,Garbanzo extra,EL CULTIVADOR,2.09,,2.09,kg,1.0,kg,2026-12-02T12:50:21.868072+00:00,peninsula,1 kg unidad
+Aldi,501000,,Garbanzos cocidos extra,ALL SEASONS,0.75,,1.88,kg,400.0,g,2026-12-02T12:50:24.022515+00:00,peninsula,400 g peso esc. unidad
+Aldi,501400,,Alubias blancas cocidas extra,ALL SEASONS,0.69,,1.73,kg,400.0,g,2026-12-02T12:50:26.228765+00:00,peninsula,400 g peso esc. unidad
+Aldi,601585700,,Alubias rojas,ALL SEASONS,1.15,,2.88,kg,400.0,g,2026-12-02T12:50:28.447979+00:00,peninsula,400 g peso esc. unidad
+Aldi,500200,,Lenteja,EL CULTIVADOR,1.45,,1.45,kg,1.0,kg,2026-12-02T12:50:30.781755+00:00,peninsula,1 kg unidad
+Aldi,503200,,Lentejas cocidas extra,ALL SEASONS,0.85,,2.13,kg,400.0,g,2026-12-02T12:50:33.015064+00:00,peninsula,400 g peso esc. unidad
+Aldi,601669800,,Spaghetti de cocción rápida,CUCINA,0.75,,1.5,kg,500.0,g,2026-12-02T12:50:35.375254+00:00,peninsula,500 g unidad
+Aldi,793700,,Spaghetti,CUCINA,1.15,,1.15,kg,1.0,kg,2026-12-02T12:50:37.655715+00:00,peninsula,1 kg unidad
+Aldi,558000,,Macarrón rayado,CUCINA,0.79,,1.58,kg,500.0,g,2026-12-02T12:50:39.948430+00:00,peninsula,500 g unidad
+Aldi,793500,,Macarrones,CUCINA,1.15,,1.15,kg,1.0,kg,2026-12-02T12:50:42.261691+00:00,peninsula,1 kg unidad
+Aldi,84200,,Yogur al estilo griego natural,MILSANI,1.39,,1.85,kg,750.0,g,2026-12-02T12:50:44.475469+00:00,peninsula,pack de 6 x 125 g
+Aldi,816501,,Yogur natural al estilo griego,MILSANI,1.79,,1.79,kg,1.0,kg,2026-12-02T12:50:46.830493+00:00,peninsula,1 kg unidad
+Aldi,684500,,Flan de vainilla,MILSANI,1.05,,1.75,kg,600.0,g,2026-12-02T12:50:49.621030+00:00,peninsula,pack de 6 x 100 g
+Aldi,952000,,Yogur natural,MILSANI,1.29,,1.29,kg,1000.0,g,2026-12-02T12:50:51.844103+00:00,peninsula,pack de 8 x 125 g
+Aldi,600556700,,Kéfir de vaca ecológico,BIO,2.99,,6.64,kg,450.0,g,2026-12-02T12:50:53.990554+00:00,peninsula,450 g unidad
+Aldi,681500,,Yogur de sabores,MILSANI,1.72,,1.15,kg,1500.0,g,2026-12-02T12:50:56.104585+00:00,peninsula,pack de 12 x 125 g
+Aldi,756500,,Pizza de jamón y queso,CUCINA,2.39,,5.76,kg,415.0,g,2026-12-02T12:50:58.405073+00:00,peninsula,415 g unidad
+Aldi,754800,,Pizza cuatro quesos,CUCINA,2.79,,6.8,kg,410.0,g,2026-12-02T12:51:00.583522+00:00,peninsula,410 g unidad
+Aldi,249200,,Pan de molde blanco,EL HORNO,1.09,,1.33,kg,820.0,g,2026-12-02T12:51:02.826098+00:00,peninsula,820 g unidad
+Aldi,647600,,Pan de molde integral,EL HORNO,1.12,,1.37,kg,820.0,g,2026-12-02T12:51:05.071948+00:00,peninsula,820 g unidad
+Aldi,601872800,,Cacao soluble,CHOCEUR,4.79,,4.79,kg,1.0,kg,2026-12-02T12:51:07.412658+00:00,peninsula,1 kg unidad
+Aldi,601260000,,Cacao instantáneo,CHOCEUR,3.64,,4.55,kg,800.0,g,2026-12-02T12:51:09.974596+00:00,peninsula,800 g unidad
+Aldi,601790100,,Café molido Gold,BARISSIMO,3,,12,kg,250.0,g,2026-12-02T12:51:12.134407+00:00,peninsula,250 g unidad
+Aldi,601675100,,Café en grano espresso cremoso,BARISSIMO,9.49,,9.49,kg,1.0,kg,2026-12-02T12:51:14.274264+00:00,peninsula,1 kg unidad
+Aldi,17400,,Agua mineral con gas,AQUA,0.41,,0.33,l,1.25,l,2026-12-02T12:51:16.519136+00:00,peninsula,"1,25 l unidad"
+Aldi,600375100,,Copos de maíz 0% azúcares añadidos,GOLDEN BRIDGE,1.45,,2.9,kg,500.0,g,2026-12-02T12:51:18.670385+00:00,peninsula,500 g unidad
+Aldi,273600,,Copos de avena integral,GOLDEN BRIDGE,0.73,,1.46,kg,500.0,g,2026-12-02T12:51:21.108834+00:00,peninsula,500 g unidad

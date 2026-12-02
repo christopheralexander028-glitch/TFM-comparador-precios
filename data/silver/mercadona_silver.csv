@@ -1,0 +1,65 @@
+supermercado,producto_id,ean,nombre,marca,precio,precio_anterior,precio_por_unidad_ref,unidad_ref,tamano,formato_tamano,fecha_consulta,almacen
+Mercadona,4240,8402001027475,"Aceite de oliva 0,4º Hacendado",Hacendado,3.6,3.7,3.6,L,1.0,l,2026-11-25T16:43:22.971792+00:00,2465
+Mercadona,4241,8402001027482,"Aceite de oliva 0,4º Hacendado",Hacendado,16.75,17.25,3.35,L,5.0,l,2026-11-25T16:43:24.875762+00:00,2465
+Mercadona,4717,8402001001192,Aceite de oliva virgen extra Hacendado,Hacendado,11.25,12.15,3.75,L,3.0,l,2026-11-25T16:43:26.740606+00:00,2465
+Mercadona,4740,8402001001185,Aceite de oliva virgen extra Hacendado,Hacendado,4.1,4.35,4.1,L,1.0,l,2026-11-25T16:43:28.658132+00:00,2465
+Mercadona,4040,8402001021626,"Aceite de girasol refinado 0,2º Hacendado",Hacendado,1.85,,1.85,L,1.0,l,2026-11-25T16:43:30.536086+00:00,2465
+Mercadona,4041,8402001021633,"Aceite de girasol refinado 0,2º Hacendado",Hacendado,8.6,,1.72,L,5.0,l,2026-11-25T16:43:32.448227+00:00,2465
+Mercadona,30167,8402001028236,Huevos,,5.25,,2.625,dz,24.0,ud,2026-11-25T16:43:34.442683+00:00,2465
+Mercadona,31505,8402001028229,Huevos medianos M,,2.85,,2.85,dc,12.0,ud,2026-11-25T16:43:36.409926+00:00,2465
+Mercadona,31504,8402001028243,Huevos grandes L,,3.05,,3.05,dc,12.0,ud,2026-11-25T16:43:38.539330+00:00,2465
+Mercadona,10380,8402001002083,Leche entera Hacendado,Hacendado,0.96,,0.96,L,1.0,l,2026-11-25T16:43:40.572813+00:00,2465
+Mercadona,10379,8402001002076,Leche entera Hacendado,Hacendado,5.76,,0.96,L,6.0,l,2026-11-25T16:43:42.624874+00:00,2465
+Mercadona,10382,8402001002106,Leche semidesnatada Hacendado,Hacendado,0.83,,0.83,L,1.0,l,2026-11-25T16:43:44.717082+00:00,2465
+Mercadona,10381,8402001002090,Leche semidesnatada Hacendado,Hacendado,4.98,,0.83,L,6.0,l,2026-11-25T16:43:46.701052+00:00,2465
+Mercadona,10384,8402001002120,Leche desnatada Hacendado,Hacendado,0.81,,0.81,L,1.0,l,2026-11-25T16:43:48.787151+00:00,2465
+Mercadona,10383,8402001002113,Leche desnatada Hacendado,Hacendado,4.86,,0.81,L,6.0,l,2026-11-25T16:43:50.846867+00:00,2465
+Mercadona,23912,8423352861402,Bebida de avena Alitey,Alitey,0.95,,0.95,L,1.0,l,2026-11-25T16:43:52.928207+00:00,2465
+Mercadona,23908,8423352866407,Bebida de avena Alitey,Alitey,5.7,,0.95,L,6.0,l,2026-11-25T16:43:54.973458+00:00,2465
+Mercadona,14707,8402001039232,Bebida de soja con calcio y vitaminas sin azúcares añadidos Hacendado,Hacendado,0.65,,0.65,L,1.0,l,2026-11-25T16:43:57.061613+00:00,2465
+Mercadona,14706,8402001039249,Bebida de soja con calcio y vitaminas sin azúcares añadidos Hacendado,Hacendado,3.9,,0.65,L,6.0,l,2026-11-25T16:43:59.162004+00:00,2465
+Mercadona,15648,8480000156488,Bebida de almendras con calcio Hacendado,Hacendado,1.1,,1.1,L,1.0,l,2026-11-25T16:44:01.186969+00:00,2465
+Mercadona,15647,8480000156471,Bebida de almendras con calcio Hacendado,Hacendado,6.6,,1.1,L,6.0,l,2026-11-25T16:44:03.187493+00:00,2465
+Mercadona,5044,8480000050441,Arroz redondo Hacendado,Hacendado,1.15,,1.15,kg,1.0,kg,2026-11-25T16:44:05.147325+00:00,2465
+Mercadona,5063,8411078010105,Arroz largo Hacendado,Hacendado,1.2,,1.2,kg,1.0,kg,2026-11-25T16:44:07.147471+00:00,2465
+Mercadona,5002,8480000050021,Arroz basmati aromático Hacendado,Hacendado,2.1,,2.1,kg,1.0,kg,2026-11-25T16:44:09.130298+00:00,2465
+Mercadona,5184,8480000051844,Arroz integral largo Hacendado,Hacendado,1.65,,1.65,kg,1.0,kg,2026-11-25T16:44:11.209172+00:00,2465
+Mercadona,5214,8480000052148,Garbanzo Hacendado,Hacendado,2.15,,2.15,kg,1.0,kg,2026-11-25T16:44:13.417401+00:00,2465
+Mercadona,26029,8480000260291,Garbanzo cocido Hacendado,Hacendado,0.8,,2.0,kg,0.57,kg,2026-11-25T16:44:15.474282+00:00,2465
+Mercadona,26019,8480000260192,Alubia cocida blanca Hacendado,Hacendado,0.75,,1.875,kg,0.57,kg,2026-11-25T16:44:17.460741+00:00,2465
+Mercadona,26000,8429386916101,Alubia cocida roja Hacendado,Hacendado,1.2,,3.0,kg,0.57,kg,2026-11-25T16:44:19.520627+00:00,2465
+Mercadona,5124,8480000051240,Alubia blanca Hacendado,Hacendado,2.45,,2.45,kg,1.0,kg,2026-11-25T16:44:21.463964+00:00,2465
+Mercadona,67609,8480000676092,Alubia roja Hacendado,Hacendado,3.0,,3.0,kg,1.0,kg,2026-11-25T16:44:23.580704+00:00,2465
+Mercadona,5330,8480000053305,Lenteja pardina Hacendado,Hacendado,1.85,,1.85,kg,1.0,kg,2026-11-25T16:44:25.643664+00:00,2465
+Mercadona,26030,8480000260307,Lenteja cocida Hacendado,Hacendado,0.9,,2.25,kg,0.57,kg,2026-11-25T16:44:27.732813+00:00,2465
+Mercadona,6331,8402001010927,Spaghetti Hacendado,Hacendado,0.85,,1.7,kg,0.5,kg,2026-11-25T16:44:29.664799+00:00,2465
+Mercadona,6245,8402001010910,Spaghetti Hacendado,Hacendado,1.2,,1.2,kg,1.0,kg,2026-11-25T16:44:31.592003+00:00,2465
+Mercadona,6326,8402001010903,Macarrón Hacendado,Hacendado,0.85,,1.7,kg,0.5,kg,2026-11-25T16:44:33.530851+00:00,2465
+Mercadona,6250,8402001010897,Macarrón Hacendado,Hacendado,1.2,,1.2,kg,1.0,kg,2026-11-25T16:44:35.569887+00:00,2465
+Mercadona,19897,5602711110327,Azúcar blanco Hacendado,Hacendado,0.9,,0.9,kg,1.0,kg,2026-11-25T16:44:37.475182+00:00,2465
+Mercadona,22349,8480000223494,Azúcar moreno de caña Hacendado,Hacendado,1.9,,1.9,kg,1.0,kg,2026-11-25T16:44:39.438099+00:00,2465
+Mercadona,20559,8480000205599,Yogur griego natural Hacendado,Hacendado,1.45,,1.934,kg,0.75,kg,2026-11-25T16:44:41.344456+00:00,2465
+Mercadona,20512,8480000205124,Yogur griego natural Hacendado,Hacendado,2.1,,2.1,kg,1.0,kg,2026-11-25T16:44:43.342659+00:00,2465
+Mercadona,68106,8480000681065,Flan de vainilla con caramelo Hacendado,Hacendado,1.1,,1.834,kg,0.6,kg,2026-11-25T16:44:45.266397+00:00,2465
+Mercadona,22313,8480000223135,Yogur natural Hacendado,Hacendado,1.0,,1.334,kg,0.75,kg,2026-11-25T16:44:47.213989+00:00,2465
+Mercadona,20029,8436547770137,Kéfir natural Hacendado sabor suave,Hacendado,1.1,,2.2,kg,0.5,kg,2026-11-25T16:44:49.274010+00:00,2465
+Mercadona,20001,8402001007897,Yogur sabores Hacendado,Hacendado,2.4,,1.2,kg,2.0,kg,2026-11-25T16:44:51.185246+00:00,2465
+Mercadona,63581,8480000635815,Pizza jamón y queso Hacendado,Hacendado,2.5,,6.025,kg,0.415,kg,2026-11-25T16:44:53.056051+00:00,2465
+Mercadona,63627,8480000636270,Pizza jamón y queso familiar Hacendado,Hacendado,3.4,,5.667,kg,0.6,kg,2026-11-25T16:44:54.952790+00:00,2465
+Mercadona,63580,8480000635808,Pizza 4 quesos Hacendado,Hacendado,2.9,,7.074,kg,0.41,kg,2026-11-25T16:44:56.883898+00:00,2465
+Mercadona,63628,8480000636287,Pizza 4 quesos familiar Hacendado,Hacendado,3.4,,5.863,kg,0.58,kg,2026-11-25T16:44:58.793290+00:00,2465
+Mercadona,82324,8480000823243,Pan de molde blanco familiar Hacendado,Hacendado,1.15,,1.403,kg,0.82,kg,2026-11-25T16:45:00.716250+00:00,2465
+Mercadona,83886,8480000838865,Pan de molde 100% integral familiar Hacendado,Hacendado,1.15,,1.403,kg,0.82,kg,2026-11-25T16:45:02.646225+00:00,2465
+Mercadona,20919,8402001044366,Cacao soluble instantáneo Hacendado,Hacendado,3.75,,4.688,kg,0.8,kg,2026-11-25T16:45:04.531498+00:00,2465
+Mercadona,8914,8402001023354,Cacao soluble instantáneo Hacendado,Hacendado,2.8,,5.6,kg,0.5,kg,2026-11-25T16:45:06.455234+00:00,2465
+Mercadona,11178,8480000111784,Café molido natural Hacendado,Hacendado,4.4,4.5,8.8,kg,0.5,kg,2026-11-25T16:45:08.383763+00:00,2465
+Mercadona,13593,8480000135933,Café molido descafeinado Hacendado,Hacendado,4.4,4.5,8.8,kg,0.5,kg,2026-11-25T16:45:10.462640+00:00,2465
+Mercadona,14799,8402001041174,Café en grano natural Hacendado,Hacendado,4.9,5.0,9.8,kg,0.5,kg,2026-11-25T16:45:12.350558+00:00,2465
+Mercadona,11021,8402001051388,Café en grano Hacendado descafeinado,Hacendado,6.25,,12.5,kg,0.5,kg,2026-11-25T16:45:14.323465+00:00,2465
+Mercadona,23448,8437008459110,Agua mineral grande Bronchales,Bronchales,2.34,,0.26,L,9.0,l,2026-11-25T16:45:16.277071+00:00,2465
+Mercadona,28035,8437008459035,Agua mineral grande Bronchales,Bronchales,1.3,,0.217,L,6.0,l,2026-11-25T16:45:18.201118+00:00,2465
+Mercadona,23449,8437008459103,Agua mineral grande Bronchales,Bronchales,0.39,,0.26,L,1.5,l,2026-11-25T16:45:20.122233+00:00,2465
+Mercadona,27366,8420887141504,Agua mineral con gas grande Cortes,Cortes,2.52,,0.28,L,9.0,l,2026-11-25T16:45:22.122557+00:00,2465
+Mercadona,27367,8420887131505,Agua mineral con gas grande Cortes,Cortes,0.42,,0.28,L,1.5,l,2026-11-25T16:45:24.113879+00:00,2465
+Mercadona,22966,8480000229663,Cereales copos de maíz Corn Flakes Hacendado 0% azúcares añadidos,Hacendado,1.5,,3.0,kg,0.5,kg,2026-11-25T16:45:26.045668+00:00,2465
+Mercadona,86341,4008713713411,Copos de avena Brüggen,Brüggen,1.3,,1.625,kg,0.8,kg,2026-11-25T16:45:27.943967+00:00,2465

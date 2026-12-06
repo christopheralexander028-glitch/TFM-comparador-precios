@@ -1,0 +1,61 @@
+supermercado,producto_id,ean,nombre,marca,precio,precio_anterior,precio_por_unidad_ref,unidad_ref,tamano,formato_tamano,fecha_consulta,almacen,formato_original
+Dia,27768,,Aceite de oliva suave Dia La Almazara del Olivar 3 L,,10.35,,3.45,l,3.0,l,2026-12-06T23:26:49.949306+00:00,sin_cp,Contenido neto: 3L
+Dia,104,,Aceite de oliva suave Dia La Almazara del Olivar 1 L,,3.6,,3.6,l,1.0,l,2026-12-06T23:26:52.044237+00:00,sin_cp,Contenido neto: 1L
+Dia,266129,,Aceite de oliva virgen extra Dia La Almazara del Olivar 3 L,,11.7,,3.9,l,3.0,l,2026-12-06T23:26:54.239591+00:00,sin_cp,Contenido neto: 3L
+Dia,112529,,Aceite de oliva virgen extra Dia La Almazara del Olivar 1 L,,4.1,,4.1,l,1.0,l,2026-12-06T23:26:56.960586+00:00,sin_cp,Contenido neto: 1L
+Dia,101,,Aceite refinado de girasol Diasol 1 L,,1.85,,1.85,l,1.0,l,2026-12-06T23:26:59.365131+00:00,sin_cp,Contenido neto: 1L
+Dia,49894,,Aceite refinado de girasol Diasol 5 L,,8.6,,1.72,l,5.0,l,2026-12-06T23:27:01.927273+00:00,sin_cp,Contenido neto: 5L
+Dia,274009,,Huevos medianos M Dia 24 unidades,,5.25,,2.63,docena,24.0,ud,2026-12-06T23:27:04.493122+00:00,sin_cp,
+Dia,274010,,Huevos medianos M de gallinas criadas en suelo Dia 12 unidades,,2.85,,2.85,docena,12.0,ud,2026-12-06T23:27:06.940003+00:00,sin_cp,
+Dia,306230,,Huevos grandes L de gallinas criadas en suelo Dia 12 unidades,,3.05,,3.05,docena,12.0,ud,2026-12-06T23:27:09.612763+00:00,sin_cp,
+Dia,608,,Leche entera Dia Láctea 1 L,,0.96,,0.96,l,1.0,l,2026-12-06T23:27:12.376832+00:00,sin_cp,Contenido neto: 1l
+Dia,608P6,,Leche entera Dia Láctea pack 6 x 1 L,,5.76,,0.96,l,6.0,l,2026-12-06T23:27:14.728582+00:00,sin_cp,Contenido neto: 6l
+Dia,504,,Leche semidesnatada Dia Láctea 1 L,,0.83,,0.83,l,1.0,l,2026-12-06T23:27:17.187505+00:00,sin_cp,Contenido neto: 1L
+Dia,504P6,,Leche semidesnatada Dia Láctea pack 6 x 1 L,,4.98,,0.83,l,6.0,l,2026-12-06T23:27:19.543549+00:00,sin_cp,Contenido neto: 6L
+Dia,607,,Leche desnatada Dia Láctea 1 L,,0.81,,0.81,l,1.0,l,2026-12-06T23:27:22.005551+00:00,sin_cp,Contenido neto: 1L
+Dia,607P6,,Leche desnatada Dia Láctea pack 6 x 1 L,,4.86,,0.81,l,6.0,l,2026-12-06T23:27:24.662251+00:00,sin_cp,Contenido neto: 6L
+Dia,267682,,Bebida de avena Dia Vegedia 1 L,,0.95,,0.95,l,1.0,l,2026-12-06T23:27:27.132800+00:00,sin_cp,Contenido neto: 1L
+Dia,293332P6,,Bebida de avena 0% azúcares Dia Vegedia pack 6 x 1 L,,4.5,,0.75,l,6.0,l,2026-12-06T23:27:29.733865+00:00,sin_cp,Contenido neto: 6L
+Dia,294324,,Bebida de soja con calcio Dia Vegedia 1 L,,0.65,,0.65,l,1.0,l,2026-12-06T23:27:31.990678+00:00,sin_cp,Contenido neto: 1L
+Dia,294324P6,,Bebida de soja con calcio Dia Vegedia pack 6 x 1 L,,3.9,,0.65,l,6.0,l,2026-12-06T23:27:34.711287+00:00,sin_cp,Contenido neto: 6L
+Dia,267684,,Bebida de almendras 0% azúcares Dia Vegedia 1 L,,1.49,,1.49,l,1.0,l,2026-12-06T23:27:37.162110+00:00,sin_cp,Contenido neto: 1L
+Dia,267684P6,,Bebida de almendras 0% azúcares Dia Vegedia pack 6 x 1 L,,8.94,,1.49,l,6.0,l,2026-12-06T23:27:39.719124+00:00,sin_cp,Contenido neto: 6L
+Dia,151,,Arroz extra Dia Arrozona 1 Kg,,1.15,,1.15,kg,,,2026-12-06T23:27:42.028196+00:00,sin_cp,
+Dia,5873,,Arroz largo Dia Arrozona 1 Kg,,1.2,,1.2,kg,1.0,kg,2026-12-06T23:27:44.428148+00:00,sin_cp,Contenido neto: 1Kg
+Dia,53397,,Arroz basmati Dia Selección Mundial 1 Kg,,2.1,,2.1,kg,1.0,kg,2026-12-06T23:27:46.877342+00:00,sin_cp,Contenido neto: 1Kg
+Dia,28809,,Arroz vaporizado Dia Arrozona 1 Kg,,1.55,,1.55,kg,1.0,kg,2026-12-06T23:27:49.337700+00:00,sin_cp,Contenido neto: 1Kg
+Dia,155,,Garbanzos Dia Vegecampo 1 Kg,,2.15,,2.15,kg,1.0,kg,2026-12-06T23:27:51.586180+00:00,sin_cp,Contenido neto: 1Kg
+Dia,1232,,Garbanzos cocidos Dia Vegecampo 400 g,,0.8,,2,kg,540.0,g,2026-12-06T23:27:53.846374+00:00,sin_cp,Contenido neto: 540g
+Dia,1233,,Alubias blancas cocidas Dia Vegecampo 400 g,,0.75,,1.88,kg,540.0,g,2026-12-06T23:27:56.310446+00:00,sin_cp,Contenido neto: 540g
+Dia,210523,,Alubias rojas cocidas Dia Vegecampo 400 g,,1.2,,3,kg,570.0,g,2026-12-06T23:27:59.058725+00:00,sin_cp,Contenido neto: 570g
+Dia,154,,Alubias blancas Dia Vegecampo 1 Kg,,2.45,,2.45,kg,1.0,kg,2026-12-06T23:28:01.366011+00:00,sin_cp,Contenido neto: 1Kg
+Dia,158,,Lentejas pardinas Dia Vegecampo 1 Kg,,1.85,,1.85,kg,1.0,kg,2026-12-06T23:28:03.680506+00:00,sin_cp,Contenido neto: 1Kg
+Dia,58809,,Lentejas cocidas Dia Vegecampo 400 g,,0.9,,2.25,kg,,,2026-12-06T23:28:06.173134+00:00,sin_cp,
+Dia,520,,Espagueti Dia Al Diante 500 g,,0.85,,1.7,kg,500.0,g,2026-12-06T23:28:08.596557+00:00,sin_cp,Contenido neto: 500g
+Dia,52208,,Espagueti Dia Al Diante 1 Kg,,1.2,,1.2,kg,1.0,kg,2026-12-06T23:28:10.986079+00:00,sin_cp,Contenido neto: 1Kg
+Dia,518,,Macarrones Dia Al Diante 500 g,,0.85,,1.7,kg,,,2026-12-06T23:28:13.613934+00:00,sin_cp,
+Dia,50973,,Macarrones Dia Al Diante 1 Kg,,1.2,,1.2,kg,1.0,kg,2026-12-06T23:28:16.068275+00:00,sin_cp,Contenido neto: 1Kg
+Dia,81798,,Azúcar blanco Dia 1 Kg,,0.9,,0.9,kg,1.0,kg,2026-12-06T23:28:18.622517+00:00,sin_cp,Contenido neto: 1Kg
+Dia,304818,,Azúcar moreno de caña integral Dia 1 Kg,,1.89,,1.89,kg,,,2026-12-06T23:28:21.101189+00:00,sin_cp,
+Dia,135285,,Yogur griego natural Dia Fidias 6 x 125 g,,1.59,,2.12,kg,750.0,g,2026-12-06T23:28:23.653080+00:00,sin_cp,Contenido neto: 750g
+Dia,165956,,Yogur griego Dia Fidias 1 Kg,,2.1,,2.1,kg,1.0,kg,2026-12-06T23:28:26.165178+00:00,sin_cp,Contenido neto: 1Kg
+Dia,105814,,Flan de vainilla Dia Caprichoso 6 x 100 g,,1.1,,1.83,kg,600.0,g,2026-12-06T23:28:28.916993+00:00,sin_cp,Contenido neto: 600g
+Dia,310847,,Yogur natural Dia Láctea 6 x 125 g,,1,,1.33,kg,,,2026-12-06T23:28:31.423692+00:00,sin_cp,
+Dia,253810,,Kéfir Dia Láctea 500 g,,1.49,,2.98,kg,500.0,g,2026-12-06T23:28:34.201377+00:00,sin_cp,Contenido neto: 500g
+Dia,100604,,Yogur sabores Dia Láctea 16 x 125 g,,2.45,,1.23,kg,2000.0,g,2026-12-06T23:28:36.607371+00:00,sin_cp,Contenido neto: 2000g
+Dia,30479,,Pizza jamón y queso Dia Al Punto 400 g,,2.41,,6.03,kg,400.0,g,2026-12-06T23:28:39.044760+00:00,sin_cp,Contenido neto: 400g
+Dia,56444,,Pizza 4 quesos Dia Al Punto 390 g,,2.76,,7.08,kg,390.0,g,2026-12-06T23:28:41.466096+00:00,sin_cp,Contenido neto: 390g
+Dia,77955,,Pan de molde blanco El Molino de Dia 820 g,,1.15,,1.4,kg,820.0,g,2026-12-06T23:28:43.823933+00:00,sin_cp,Contenido neto: 820g
+Dia,266075,,Pan de molde trigo integral El Molino de Dia 820 g,,1.29,,1.57,kg,820.0,g,2026-12-06T23:28:46.072804+00:00,sin_cp,Contenido neto: 820g
+Dia,238,,Cacao soluble Dia Temptation 900 g,,4.41,,4.9,kg,900.0,g,2026-12-06T23:28:48.737109+00:00,sin_cp,Contenido neto: 900g
+Dia,237,,Cacao soluble Dia Temptation 500 g,,2.79,,5.58,kg,500.0,g,2026-12-06T23:28:51.168275+00:00,sin_cp,Contenido neto: 500g
+Dia,218159,,Café molido natural Dia Cafetería 2 x 250 g,,4.49,,8.98,kg,500.0,g,2026-12-06T23:28:54.005100+00:00,sin_cp,Contenido neto: 500g
+Dia,1161,,Café molido natural descafeinado Dia Cafetería 250 g,,2.5,,10,kg,250.0,g,2026-12-06T23:28:56.518604+00:00,sin_cp,Contenido neto: 250g
+Dia,120827,,Café en grano natural Dia Cafetería 500 g,,4.99,,9.98,kg,500.0,g,2026-12-06T23:28:58.967015+00:00,sin_cp,Contenido neto: 500g
+Dia,306436,,Café en grano descafeinado natural Dia Cafetería 500 g,,5.99,,11.98,kg,,,2026-12-06T23:29:01.434474+00:00,sin_cp,
+Dia,311507P6,,"Agua mineral muy débil Dia pack 6 x 1,5 L",,2.4,,0.27,l,,,2026-12-06T23:29:03.772226+00:00,sin_cp,
+Dia,26996,,Agua mineral Dia 5 L,,0.68,,0.14,l,5.0,l,2026-12-06T23:29:06.558512+00:00,sin_cp,Contenido neto: 5L
+Dia,26995,,"Agua mineral Dia 1,5 L",,0.27,,0.18,l,1.5,l,2026-12-06T23:29:08.863183+00:00,sin_cp,Contenido neto: 1.5L
+Dia,99265,,"Agua mineral con gas Dia 1,5 L",,0.42,,0.28,l,1.5,l,2026-12-06T23:29:11.436153+00:00,sin_cp,Contenido neto: 1.5L
+Dia,66956,,Cereales copos de maíz corn flakes Gran Dia 500 g,,1.49,,2.98,kg,500.0,g,2026-12-06T23:29:13.711430+00:00,sin_cp,Contenido neto: 500g
+Dia,105429,,Copos de avena Gran Dia 500 g,,0.82,,1.64,kg,500.0,g,2026-12-06T23:29:16.189200+00:00,sin_cp,Contenido neto: 500g

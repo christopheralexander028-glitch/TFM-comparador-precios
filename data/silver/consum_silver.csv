@@ -1,0 +1,55 @@
+supermercado,producto_id,ean,nombre,marca,precio,precio_anterior,precio_por_unidad_ref,unidad_ref,tamano,formato_tamano,fecha_consulta,almacen,formato_original
+consum,7414808,8414807556844,Aceite de Oliva Suave,CONSUM,10.15,,3.38,l,3.0,l,2026-12-07,sin_cp,3 L
+consum,7285240,8414807541222,Aceite de Oliva Suave,CONSUM,3.5,,3.5,l,1.0,l,2026-12-07,sin_cp,1 L
+consum,7281074,8414807540386,Aceite de Oliva Virgen Extra,CONSUM,11.0,,3.67,l,3.0,l,2026-12-07,sin_cp,3 L
+consum,7265705,8414807539458,Aceite Oliva Virgen Extra Botella,CONSUM,4.0,,4.0,l,1.0,l,2026-12-07,sin_cp,1 L
+consum,7285166,8414807548856,Aceite de Girasol Botella,CONSUM,1.85,,1.85,l,1.0,l,2026-12-07,sin_cp,1 L
+consum,7285179,8414807548870,Aceite de Girasol Botella,CONSUM,8.6,,1.72,l,5.0,l,2026-12-07,sin_cp,5 L
+consum,7385631,8437004036773,Huevos S/M Medianos 24 Unidades,MONTERDE,5.25,,2.63,docena,24.0,ud,2026-12-07,sin_cp,24 Unidades
+consum,7098382,8437004036544,Huevos M Medianos Docena,MONTERDE,2.85,,2.85,docena,12.0,ud,2026-12-07,sin_cp,Docena
+consum,7405038,8437004036599,Huevo L/XL Docena,MONTERDE,4.19,,4.19,docena,12.0,ud,2026-12-07,sin_cp,Docena
+consum,7080596,8414807514202,Leche Entera Brik,CONSUM,0.96,,0.96,l,1.0,l,2026-12-07,sin_cp,1 L
+consum,7080604,8414807514219,Leche Semidesnatada Brik,CONSUM,0.83,,0.83,l,1.0,l,2026-12-07,sin_cp,1 L
+consum,7080612,8414807514233,Leche Desnatada Brik,CONSUM,0.81,,0.81,l,1.0,l,2026-12-07,sin_cp,1 L
+consum,7355980,8414807549952,Bebida de Avena con Calcio Brik,CONSUM,1.2,,1.2,l,1.0,l,2026-12-07,sin_cp,1 L
+consum,7113764,8414807518637,Bebida de Soja con Calcio Brik,CONSUM,0.65,,0.65,l,1.0,l,2026-12-07,sin_cp,1 L
+consum,7417004,8414807557162,Bebida de Almendra con Calcio Brik,CONSUM,1.1,,1.1,l,1.0,l,2026-12-07,sin_cp,1 L
+consum,7022762,8414807500014,Arroz Redondo Extra Origen España,CONSUM,1.15,,1.15,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,7022754,8414807500038,Arroz Largo,CONSUM,1.2,,1.2,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,7095610,8414807516336,Arroz Basmati,CONSUM,2.1,,2.1,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,7022726,8414807500021,Arroz Vaporizado,CONSUM,1.55,,1.55,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,7316763,8414807544704,Garbanzo Lechoso Paquete,CONSUM,2.5,,2.5,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,7043987,8414807502292,Garbanzo Cocido Frasco,CONSUM,0.8,,2.0,kg,,,2026-12-07,sin_cp,
+consum,7043979,8414807502339,Alubia Blanca Cocida Frasco,CONSUM,0.75,,1.88,kg,,,2026-12-07,sin_cp,
+consum,7466043,8425205013693,Alubia Roja Frasco,PEDRO LUIS,2.35,,4.7,kg,,,2026-12-07,sin_cp,
+consum,7316755,8414807544698,Alubia Blanca Paquete,CONSUM,2.45,,2.45,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,7412914,8420933002445,Alubias Rojas Paquete,DON PEDRO,2.05,,4.1,kg,,,2026-12-07,sin_cp,
+consum,7316784,8414807544742,Lentejas Paquete,CONSUM,2.05,,2.05,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,7043982,8414807502315,Lenteja Pardina Cocida Frasco,CONSUM,0.89,,2.23,kg,,,2026-12-07,sin_cp,
+consum,7060536,8414807503732,Spaghetti Paquete,CONSUM,0.85,,1.7,kg,,,2026-12-07,sin_cp,
+consum,7262488,8414807532893,Spaghetti Paquete,CONSUM,1.2,,1.2,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,7060531,8414807503664,Macarrones Paquete,CONSUM,0.85,,1.7,kg,,,2026-12-07,sin_cp,
+consum,7259104,8414807532886,Macarrones Paquete,CONSUM,1.2,,1.2,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,2453884,8410714102129,Azúcar Blanco Paquete,AZUCARERA,0.9,,0.9,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,7384196,8410714110919,Azúcar Moreno Paquete,AZUCARERA,1.9,,1.9,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,7340784,8414807547798,Yogur Griego Natural Pack de 4 Unidades,CONSUM,1.02,,2.04,kg,4.0,ud,2026-12-07,sin_cp,4 Unidades
+consum,7463904,8414807562067,Yogur Griego Natural,CONSUM,2.1,,2.1,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,7192037,8414807530059,Flan de Vainilla Pack de 6 Unidades,CONSUM,1.1,,1.83,kg,6.0,ud,2026-12-07,sin_cp,6 Unidades
+consum,7199636,8414807530721,Yogur Natural Pack de 12 Unidades,CONSUM,2.15,,1.43,kg,12.0,ud,2026-12-07,sin_cp,12 Unidades
+consum,7432735,8414807558909,Kéfir Natural Sólido,CONSUM,1.09,,2.18,kg,,,2026-12-07,sin_cp,
+consum,7199776,8414807530936,Yogur Sabores Pack de 12 Unidades,CONSUM,1.95,,1.3,kg,12.0,ud,2026-12-07,sin_cp,12 Unidades
+consum,7142474,8414807519771,Pizza Jamón y Queso al Horno de Piedra,CONSUM,2.5,,6.25,kg,,,2026-12-07,sin_cp,
+consum,7142479,8414807519788,Pizza 4 Quesos al Horno de Piedra,CONSUM,2.9,,7.25,kg,,,2026-12-07,sin_cp,
+consum,7194884,8414807530325,Pan Molde Normal,CONSUM,1.15,,1.4,kg,,,2026-12-07,sin_cp,
+consum,7194889,8414807530332,Pan Molde Integral,CONSUM,1.15,,1.4,kg,,,2026-12-07,sin_cp,
+consum,7252489,8414807537409,Cacao Instantáneo,CONSUM,4.69,,4.69,kg,1.0,kg,2026-12-07,sin_cp,1 Kg
+consum,7078587,8414807513816,Cacao Soluble,CONSUM,2.8,,5.6,kg,,,2026-12-07,sin_cp,
+consum,7045255,8414807502490,Café Molido Natural,CONSUM,2.5,,10.0,kg,,,2026-12-07,sin_cp,
+consum,7045268,8414807502513,Café Descafeinado Molido Natural,CONSUM,2.5,,10.0,kg,,,2026-12-07,sin_cp,
+consum,7386118,8414807553171,Café Grano Natural,CONSUM,4.9,,9.8,kg,,,2026-12-07,sin_cp,
+consum,7386105,8414807553164,Café Grano Descafeinado,CONSUM,6.25,,12.5,kg,,,2026-12-07,sin_cp,
+consum,7099646,8414807510358,Agua Mineral Natural Garrafa,CONSUM,0.69,,0.14,l,5.0,l,2026-12-07,sin_cp,5 L
+consum,7075299,8414807510341,Agua Mineral Natural. Botella,CONSUM,0.27,,0.18,l,1.5,l,2026-12-07,sin_cp,"1,5 L"
+consum,7169993,8414807525925,Agua Mineral con Gas Botella,CONSUM,0.42,,0.28,l,1.5,l,2026-12-07,sin_cp,"1,5 L"
+consum,7256873,8414472102308,Corn Flakes Classic sin Azúcar y sin Gluten,ESGIR,2.15,,7.17,kg,,,2026-12-07,sin_cp,
+consum,7427933,8414807558305,Copos de Avena,CONSUM,0.89,,1.78,kg,,,2026-12-07,sin_cp,
